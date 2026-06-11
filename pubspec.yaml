@@ -1,0 +1,186 @@
+name: healthy_fit_habit
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations: # ✅ Add this
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  #Lottie Animation
+  lottie: ^3.3.2
+  #Firebase
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.1
+  #Goole Sign In
+  google_sign_in: ^6.2.1
+  #Tape Slider for Input height and Weight
+  tape_slider: ^0.0.2
+  #Number picker for Age and Weight
+  numberpicker: ^2.1.2
+  #Page Transition
+  page_transition: ^2.2.1
+  #Bottom Navigator Button
+  stylish_bottom_bar: ^1.1.1
+  #SQLite for Database
+  sqflite: ^2.4.2
+  #path and path provider
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  provider: ^6.1.5+1
+  #Shared Preference
+  shared_preferences: ^2.5.3
+  # Utils
+  intl: ^0.20.2
+  #Image Picker
+  image_picker: ^1.2.1
+  #chart
+  fl_chart: ^1.1.1
+  #for share
+  share_plus: ^12.0.1
+  #Screenshot
+  screenshot: ^3.0.0
+  #Notification
+  flutter_local_notifications: ^17.2.2
+  #time zone
+  timezone: ^0.9.0
+  permission_handler: ^12.0.1
+  #razor pay
+  razorpay_flutter: ^1.4.0
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/images/icons/
+    - assets/lotties/
+    - assets/data/plans/diet/indian/male/veg/
+    - assets/data/plans/diet/indian/male/non_veg/
+    - assets/data/plans/diet/indian/male/eggetarian/
+    - assets/data/plans/diet/indian/male/vegan/
+    - assets/data/plans/diet/indian/female/veg/
+    - assets/data/plans/diet/indian/female/non_veg/
+    - assets/data/plans/diet/indian/female/eggetarian/
+    - assets/data/plans/diet/indian/female/vegan/
+    - assets/data/plans/diet/international/male/veg/
+    - assets/data/plans/diet/international/male/non_veg/
+    - assets/data/plans/diet/international/male/eggetarian/
+    - assets/data/plans/diet/international/male/vegan/
+    - assets/data/plans/diet/international/female/veg/
+    - assets/data/plans/diet/international/female/non_veg/
+    - assets/data/plans/diet/international/female/eggetarian/
+    - assets/data/plans/diet/international/female/vegan/
+    - assets/data/plans/workout/indian/male/
+    - assets/data/plans/workout/indian/female/
+    - assets/data/plans/workout/international/male/
+    - assets/data/plans/workout/international/female/
+
+    - assets/data/plans/specialized/workout/indian/
+    - assets/data/plans/specialized/workout/international/
+    - assets/data/plans/specialized/diet/indian/veg/
+    - assets/data/plans/specialized/diet/indian/non_veg/
+    - assets/data/plans/specialized/diet/indian/vegan/
+    - assets/data/plans/specialized/diet/indian/eggetarian/
+    - assets/data/plans/specialized/diet/international/veg/
+    - assets/data/plans/specialized/diet/international/non_veg/
+    - assets/data/plans/specialized/diet/international/vegan/
+    - assets/data/plans/specialized/diet/international/eggetarian/
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: regular
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+    #       - asset: fonts/Schyler-Italic.ttf
+    #         style: italic
+    - family: medium
+      fonts:
+        - asset: assets/fonts/Poppins-Medium.ttf
+    #       - asset: fonts/TrajanPro_Bold.ttf
+    #         weight: 700
+    - family: semibold
+      fonts:
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+    #       - asset: fonts/TrajanPro_Bold.ttf
+    #         weight: 700
+    #
+    - family: Bold
+      fonts:
+        - asset: assets/fonts/Poppins-Bold.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/AppIcon.png"  # Your icon file path
+  adaptive_icon_background: "#000000"  # Background color for Android
+  adaptive_icon_foreground: "assets/images/AppIcon.png"  # Foreground icon
+  remove_alpha_ios: true
